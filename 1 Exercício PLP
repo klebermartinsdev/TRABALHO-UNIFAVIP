@@ -1,0 +1,114 @@
+1) Faça um Programa que mostre a mensagem "Alunos - PLP Unifavip 2022.2" na tela.
+
+print("Alunos - PLP Unifavip 2022.2")
+
+---------------------------------------------------------------------------------
+
+2) Faça um Programa que peça um número e então mostre a mensagem O número informado foi [número].
+
+
+numero = input("Digite um numero: ")
+
+print("O Numero é :", numero)
+---------------------------------------------------------------------------------
+3) Faça um Programa que peça dois números e mostre como resultado a soma.
+
+numero1 = int(input("Digite um numero: "))
+numero2 = int(input("Digite outro numero: "))
+soma = numero1 + numero2
+print("A soma desses numeros é:", soma)
+
+---------------------------------------------------------------------------------
+4) Faça um Programa que peça as 4 notas bimestrais e mostre a média.
+
+ nota1 = np.double(input("Digite a 1ª nota: "))
+nota2 = np.double(input("Digite a 2ª nota: "))
+nota3 = np.double(input("Digite a 3ª nota: "))
+nota4 = np.double(input("Digite a 4ª nota: "))
+
+media = (nota1 + nota2 + nota3 + nota4) / 4
+
+print("Essa é a media: ", media)
+
+---------------------------------------------------------------------------------
+5) Faça um Programa que converta metros para centímetros.
+
+
+metros = np.double(input("Digite o valor em metros: "))
+centimetros = metros * 100
+
+print(metros, "metros equivalem a", centimetros, "centímetros")
+
+---------------------------------------------------------------------------------
+6) Faça um Programa que peça o raio de um círculo, calcule e mostre sua área.
+
+import math 
+raio = float(input("Digite o raio do círculo: "))
+area = math.pi * raio ** 2
+
+print("A área do círculo é:", area)
+
+---------------------------------------------------------------------------------
+7) Faça um Programa que calcule a área de um quadrado, em seguida mostre o dobro desta área para o usuário.
+
+lado1 = float(input("Digite o tamanho do lado do quadrado: "))
+
+area = lado ** 2
+Calcula o dobro da área
+dobro_area = area * 2
+
+print("A área do quadrado é:", area)
+print("O dobro da área é:", dobro_area)
+
+---------------------------------------------------------------------------------
+8) Faça um Programa que pergunte quanto você ganha por hora e o número de horas trabalhadas no mês. Calcule e mostre o total do seu salário no referido mês.
+
+valor_hora = float(input("Quanto você ganha por hora? "))
+horas_trabalhadas = float(input("Quantas horas você trabalhou no mês? "))
+
+
+salario = valor_hora * horas_trabalhadas36
+print("O total do seu salário no mês é:", salario)
+
+---------------------------------------------------------------------------------
+9) Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
+C = 5 * ((F-32) / 9).
+
+fahrenheit = float(input("Digite a temperatura em Fahrenheit: "))
+celsius = 5 * ((fahrenheit - 32) / 9)
+
+print("A temperatura em Celsius é:", celsius)
+
+---------------------------------------------------------------------------------
+10) Faça um Programa que peça a temperatura em graus Celsius, transforme e mostre em graus Fahrenheit.
+
+
+celsius = float(input("Digite a temperatura em Celsius: "))
+fahrenheit = (celsius * 9 / 5) + 32
+
+print("A temperatura em Fahrenheit é:", fahrenheit)
+
+---------------------------------------------------------------------------------
+11) Faça um Programa que peça 2 números inteiros e um número real. Calcule e mostre:
+   o produto do dobro do primeiro com metade do segundo.
+  a soma do triplo do primeiro com o terceiro.
+  o terceiro elevado ao cubo.
+
+
+num1 = int(input("Digite o 1º número inteiro: "))
+num2 = int(input("Digite o 2º número inteiro: "))
+num3 = float(input("Digite um número real: "))
+
+
+produto = (2 * num1) * (num2 / 2)
+
+
+soma = (3 * num1) + num3
+cubo = num3 ** 3
+
+print("O produto do dobro do primeiro com metade do segundo é:", produto)
+print("A soma do triplo do primeiro com o terceiro é:", soma)
+print("O terceiro número elevado ao cubo é:", cubo)
+
+
+
